@@ -4,6 +4,7 @@
 |    2 | edit name for password users              | in progress |
 |    3 | edit languages                            | in progress |
 |    4 | layout profile dialog                     | in progress |
+|    5 | image url/upload for password users       | planned     |
 
 1. sidebar header
    
@@ -15,3 +16,4 @@
    * find better way for deleting languages (no hover)
 
 4. layout profile dialog
+5. image url/upload for password users
