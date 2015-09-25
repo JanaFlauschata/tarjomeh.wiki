@@ -7,6 +7,8 @@
 * administrative settings
 * archive
 * friends
+* firebase alternatives
+* performance
 
 **bugs**
 * [firebase-collection vs. restamped template](https://github.com/JanaFlauschata/tarjomeh/wiki/firebase-collection-does-not-work-within-restamped-conditional-template)
