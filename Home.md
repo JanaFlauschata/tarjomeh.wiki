@@ -2,6 +2,7 @@
 
 **epics**
 * [profile management](https://github.com/JanaFlauschata/tarjomeh/wiki/profile-management)
+* design
 * user list display
 * translate
 * administrative settings
