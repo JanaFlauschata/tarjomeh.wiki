@@ -3,6 +3,7 @@
 |    1 | sidebar header                            | in progress |
 |    2 | edit name for password users              | in progress |
 |    3 | edit languages                            | in progress |
+|    4 | layout profile dialog                     | in progress |
 
 1. sidebar header
    
@@ -10,3 +11,4 @@
 
 2. edit name for password users
 3. edit languages
+4. layout profile dialog
