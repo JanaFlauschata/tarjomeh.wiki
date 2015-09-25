@@ -7,5 +7,6 @@
 1. sidebar header
    
    * think about stats (number of translations, points, ...)
+
 2. edit name for password users
 3. edit languages
