@@ -5,6 +5,7 @@
 |    3 | edit languages                            | in progress |
 |    4 | layout profile dialog                     | in progress |
 |    5 | image url/upload for password users       | planned     |
+|    6 | maybe fit size of screen to screensize    | planned     |
 
 1. sidebar header
    
@@ -17,3 +18,6 @@
 
 4. layout profile dialog
 5. image url/upload for password users
+6. maybe fit size of screen to screensize
+
+   * iron-media-query
