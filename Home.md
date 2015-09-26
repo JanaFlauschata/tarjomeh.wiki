@@ -1,14 +1,14 @@
 # tarjomeh wiki
 
 **epics**
-* [profile management](https://github.com/JanaFlauschata/tarjomeh/wiki/profile-management) (0/6)
+* [profile management](https://github.com/JanaFlauschata/tarjomeh/wiki/profile-management) (1/7)
 * design
 * user list display
 * translate
 * administrative settings
 * archive
 * friends
-* [login](https://github.com/JanaFlauschata/tarjomeh/wiki/login)
+* [login](https://github.com/JanaFlauschata/tarjomeh/wiki/login) (0/1)
 * firebase alternatives
 * performance
 
