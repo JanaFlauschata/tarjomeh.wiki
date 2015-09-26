@@ -8,7 +8,7 @@
 * administrative settings
 * archive
 * friends
-* login
+* [login](https://github.com/JanaFlauschata/tarjomeh/wiki/login)
 * firebase alternatives
 * performance
 
