@@ -1,7 +1,7 @@
 # tarjomeh wiki
 
 **epics**
-* [profile management](https://github.com/JanaFlauschata/tarjomeh/wiki/profile-management) (1/7)
+* [profile management](https://github.com/JanaFlauschata/tarjomeh/wiki/profile-management) (1/8)
 * design
 * user list display
 * translate
