@@ -8,6 +8,8 @@
 |    6 | maybe fit size of screen to screensize    | planned     |
 |    7 | profile might be saved to undefined user  | in progress |
 |    8 | save last active timestamp in profile     | in progress |
+|    9 | don't show add icon when list is empty    | planned     |
+|   10 | synchronize native/learning languages     | planned     |
 
 1. sidebar header
    
