@@ -8,6 +8,7 @@
 * administrative settings
 * archive
 * friends
+* login
 * firebase alternatives
 * performance
 
