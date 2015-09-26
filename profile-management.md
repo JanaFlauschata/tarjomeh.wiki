@@ -25,4 +25,4 @@
 
 7. profile might be saved to undefined user
    
-   not sure how to reproduce
+   * not sure how to reproduce
