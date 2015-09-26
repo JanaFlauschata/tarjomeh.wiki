@@ -25,4 +25,4 @@
 
 7. profile might be saved to undefined user
    
-   * not sure how to reproduce
+   * not sure how to reproduce -> changed compute function so that the location of the collection does not have to be changed
