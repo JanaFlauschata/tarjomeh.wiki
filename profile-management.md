@@ -6,6 +6,7 @@
 |    4 | layout profile dialog                     | in progress |
 |    5 | image url/upload for password users       | planned     |
 |    6 | maybe fit size of screen to screensize    | planned     |
+|    7 | profile might be saved to undefined user  | in progress |
 
 1. sidebar header
    
@@ -21,3 +22,7 @@
 6. maybe fit size of screen to screensize
 
    * iron-media-query
+
+7. profile might be saved to undefined user
+   
+   not sure how to reproduce
