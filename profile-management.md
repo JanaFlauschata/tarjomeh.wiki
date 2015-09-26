@@ -1,12 +1,13 @@
 | item | summary                                   | status      |
 |------|-------------------------------------------|-------------|
 |    1 | sidebar header                            | in progress |
-|    2 | edit name for password users              | in progress |
+|    2 | edit name for password users              | done        |
 |    3 | edit languages                            | in progress |
 |    4 | layout profile dialog                     | in progress |
 |    5 | image url/upload for password users       | planned     |
 |    6 | maybe fit size of screen to screensize    | planned     |
 |    7 | profile might be saved to undefined user  | in progress |
+|    7 | save last active timestamp in profile     | in progress |
 
 1. sidebar header
    
